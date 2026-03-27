@@ -1,8 +1,10 @@
 import pool from "../config/db.js";
 
 export const createUser = async (req, res) => {
-  try {
-
+  try {  
+   
+    
+    
     //  Extract data from request body
     const { name, email } = req.body;
 
